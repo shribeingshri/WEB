@@ -38,6 +38,9 @@
 .photo-row .photo-slot:last-child:nth-child(odd){height:300px}
 .photo-grid.four .photo-slot{height:185px}
 .photo-slot img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block}
+.certificate-photo-slot{overflow:hidden;border-radius:4px;background:#fff;border:1px solid var(--line);height:190px;padding:6px}
+.certificate-photo-slot img{width:100%;height:100%;object-fit:contain;display:block}
+.seminar-photo{margin-top:18px;max-width:420px;height:320px}
 
 /* STYLE GUIDE / CODE MAP
    1. :root stores the shared navy, steel, page, text, and border colors.
